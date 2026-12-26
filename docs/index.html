@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:," />
+  <title>Fantasy Basketball — SwiftUI iOS &amp; Django REST Application</title>
+  <meta name="description" content="Fantasy Basketball is a SwiftUI iOS and Django REST Framework collectible basketball card and roster-management application featuring 3D player cards, PackMarket openings, and an API inspector." />
+  <meta name="theme-color" content="#101113" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="portfolio-back" href="https://erturkeryavuz.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">←</span>
+          <span>Back to Portfolio</span>
+        </a>
+        <span class="topbar-divider" aria-hidden="true"></span>
+        <div class="brand">
+          <img src="assets/basketball-logo.svg" width="30" height="30" alt="" aria-hidden="true" class="brand-emblem" />
+          <div>
+            <div class="brand-title">Fantasy Basketball</div>
+            <div class="brand-sub">iOS &amp; Django Basketball App</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btnWatchTutorial" class="btn btn-tutorial" type="button" aria-controls="tutorialDock" aria-expanded="false">
+          ▶ Watch Tutorial
+        </button>
+        <button id="btnAddCredits" class="btn" type="button" title="Add 1,000 preview credits to test all pack tiers">
+          +1,000 Credits
+        </button>
+        <button id="btnResetDemo" class="btn btn-ghost" type="button">
+          Reset Session
+        </button>
+        <a class="btn btn-ghost" href="https://github.com/erturkeryavuz/fantasy-basketball-demo" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero-strip" aria-labelledby="heroHeading">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">Full-Stack iOS &amp; Django · Maltepe University</p>
+          <h1 id="heroHeading" class="hero-title">Fantasy <em>Basketball</em></h1>
+          <p class="hero-desc">
+            A collectible basketball card and roster-management application pairing a native SwiftUI iOS client with a Django REST Framework backend. Browse club rosters, filter players, open card packs, inspect matching DRF endpoints, or launch the guided tutorial.
+          </p>
+        </div>
+
+        <aside class="hero-meta" aria-label="Project summary">
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Stack</span>
+            <span class="hero-meta-value">SwiftUI · Django 5 · DRF</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Features</span>
+            <span class="hero-meta-value">3D Player Cards · PackMarket · Club Rosters</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Preview</span>
+            <span class="hero-meta-value">Offline Sample Data · No Live Backend</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="tour-bar" aria-label="App screen shortcuts">
+      <span class="tour-label">App Screens</span>
+      <button class="tour-pill active" type="button" data-tour="welcome">1. Welcome</button>
+      <button class="tour-pill" type="button" data-tour="home">2. Home Menu</button>
+      <button class="tour-pill" type="button" data-tour="market">3. PackMarket</button>
+      <button class="tour-pill" type="button" data-tour="pack-diamond">4. Open Pack</button>
+      <button class="tour-pill" type="button" data-tour="my-cards">5. My Cards</button>
+      <button class="tour-pill" type="button" data-tour="players">6. Players Grid</button>
+      <button class="tour-pill" type="button" data-tour="player-card">7. 3D Player Card</button>
+      <button class="tour-pill" type="button" data-tour="teams">8. Teams</button>
+    </nav>
+
+    <section id="tutorialDock" class="tutorial-dock" aria-label="Guided tutorial controls" hidden>
+      <div class="tutorial-dock-top">
+        <div class="tutorial-meta">
+          <span id="tutorialStepBadge" class="tutorial-step-badge">Stage 1 / 10</span>
+          <span id="tutorialStateBadge" class="tutorial-state-badge">Playing</span>
+          <h2 id="tutorialStageTitle" class="tutorial-stage-title">Welcome</h2>
+        </div>
+        <div class="tutorial-controls" role="group" aria-label="Tutorial playback controls">
+          <button id="btnTutPrev" class="btn btn-ghost tutorial-btn" type="button">← Previous</button>
+          <button id="btnTutPlayPause" class="btn btn-tutorial tutorial-btn" type="button" aria-pressed="true">Pause</button>
+          <button id="btnTutNext" class="btn btn-ghost tutorial-btn" type="button">Next →</button>
+          <button id="btnTutRestart" class="btn btn-ghost tutorial-btn" type="button">Restart</button>
+          <button id="btnTutExit" class="btn tutorial-btn" type="button">Exit / Explore Manually</button>
+        </div>
+      </div>
+      <div class="tutorial-progress-track" role="progressbar" id="tutorialProgress" aria-label="Tutorial progress" aria-valuemin="1" aria-valuemax="10" aria-valuenow="1">
+        <div id="tutorialProgressFill" class="tutorial-progress-fill" style="width: 10%;"></div>
+      </div>
+      <p id="tutorialNarration" class="tutorial-narration" aria-live="polite"></p>
+    </section>
+
+    <div class="workspace-grid">
+      <!-- Left: Faithful iOS SwiftUI Phone Frame (pure NavigationStack, no invented bottom tab bar) -->
+      <section class="phone-stage" aria-label="Interactive iOS SwiftUI application presentation">
+        <div class="phone-scale-box">
+          <div class="phone-bezel">
+            <div class="phone-screen">
+              <div id="iosStatusbar" class="ios-statusbar" aria-hidden="true">
+                <span>9:41</span>
+                <div class="dynamic-island"></div>
+                <div class="ios-icons">
+                  <span>5G</span>
+                  <span>100%</span>
+                </div>
+              </div>
+
+              <div id="phoneBody" class="phone-app-body" tabindex="0" aria-live="polite"></div>
+
+              <div id="homeIndicator" class="home-indicator" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <p class="phone-caption">
+          Interactive SwiftUI browser preview · <a href="notices.html">Media credits &amp; licenses</a>
+        </p>
+      </section>
+
+      <!-- Right: Engineering & API Inspector -->
+      <section class="inspector-shell" aria-label="Technical API and architecture inspector">
+        <div class="inspector-tabs" role="tablist" aria-label="Inspector sections">
+          <button id="tabTrace" class="inspector-tab" role="tab" type="button" aria-selected="true" aria-controls="panelTrace" data-inspector="trace">
+            Live API Trace
+          </button>
+          <button id="tabLeague" class="inspector-tab" role="tab" type="button" aria-selected="false" aria-controls="panelLeague" data-inspector="league">
+            Backend-Only League Engine
+          </button>
+          <button id="tabArch" class="inspector-tab" role="tab" type="button" aria-selected="false" aria-controls="panelArch" data-inspector="arch">
+            Architecture &amp; Security
+          </button>
+        </div>
+
+        <div id="panelTrace" class="inspector-body" role="tabpanel" aria-labelledby="tabTrace"></div>
+        <div id="panelLeague" class="inspector-body" role="tabpanel" aria-labelledby="tabLeague" hidden></div>
+        <div id="panelArch" class="inspector-body" role="tabpanel" aria-labelledby="tabArch" hidden></div>
+      </section>
+    </div>
+
+    <div id="srAnnouncer" class="sr-only" aria-live="assertive"></div>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="https://erturkeryavuz.netlify.app/" target="_blank" rel="noopener noreferrer">← Back to Portfolio</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="notices.html">Media Credits &amp; Licenses</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/erturkeryavuz/fantasy-basketball-demo" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+      <div class="footer-meta">
+        <span>Independent portfolio project by <a href="https://github.com/erturkeryavuz" target="_blank" rel="noopener noreferrer">Ertürk Eryavuz</a> · Unaffiliated · Fictional players · Offline sample data</span>
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="ridgeportGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#134E4A" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29" fill="url(#ridgeportGrad)" stroke="#E7D8B1" stroke-width="3.2" />
+  <circle cx="32" cy="32" r="23.5" stroke="#E7D8B1" stroke-opacity="0.45" stroke-width="1.2" />
+  <path d="M14 42 Q32 34 50 42" stroke="#E7D8B1" stroke-width="1.8" stroke-linecap="round" opacity="0.7" />
+  <text x="32" y="34" text-anchor="middle" fill="#FDF6E3" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="14.5" font-weight="900" letter-spacing="0.6">RPL</text>
+</svg>
