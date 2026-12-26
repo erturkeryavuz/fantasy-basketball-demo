@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14161A"/>
+      <stop offset="55%" stop-color="#101113"/>
+      <stop offset="100%" stop-color="#0B0C0E"/>
+    </linearGradient>
+    <radialGradient id="courtGlow" cx="68%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#C2410C" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#101113" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#B49A78"/>
+    </linearGradient>
+    <linearGradient id="ballGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="phoneShell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222731"/>
+      <stop offset="100%" stop-color="#14171E"/>
+    </linearGradient>
+    <linearGradient id="phoneScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141925"/>
+      <stop offset="100%" stop-color="#0D1119"/>
+    </linearGradient>
+    <linearGradient id="dbdCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="55%" stop-color="#0F2C6E"/>
+      <stop offset="100%" stop-color="#081329"/>
+    </linearGradient>
+    <linearGradient id="dbdShine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pack_gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B2D12"/>
+      <stop offset="100%" stop-color="#1F1709"/>
+    </linearGradient>
+    <linearGradient id="pack_amethyst" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E1A42"/>
+      <stop offset="100%" stop-color="#180E24"/>
+    </linearGradient>
+    <linearGradient id="pack_diamond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13294B"/>
+      <stop offset="100%" stop-color="#0B1930"/>
+    </linearGradient>
+    <filter id="phoneShadow" x="-16%" y="-10%" width="132%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.58"/>
+    </filter>
+    <filter id="cardShadow" x="-18%" y="-12%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#000000" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#courtGlow)"/>
+
+  <!-- Subtle architectural frame lines -->
+  <line x1="596" y1="68" x2="596" y2="796" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <line x1="76" y1="796" x2="1524" y2="796" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+  <!-- LEFT EDITORIAL COLUMN (clean hierarchy + intentional negative space) -->
+  <g>
+    <text x="76" y="182" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3.2" fill="#B49A78">FULL-STACK BASKETBALL APP</text>
+
+    <text x="76" y="274" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="78" font-weight="700" fill="#F1EDE5" letter-spacing="-1.2">Fantasy</text>
+    <text x="76" y="358" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="78" font-style="italic" font-weight="400" fill="#B49A78" letter-spacing="-0.8">Basketball</text>
+
+    <rect x="76" y="396" width="76" height="3.5" rx="1.75" fill="url(#accentRule)"/>
+
+    <text x="76" y="454" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#C9C5BC">Collect rarity-tiered player cards,</text>
+    <text x="76" y="486" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#C9C5BC">open weighted card packs, and</text>
+    <text x="76" y="518" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#C9C5BC">explore club rosters on iOS.</text>
+
+    <!-- Restrained Stack Pills (zero repetition with kicker) -->
+    <g transform="translate(76, 574)">
+      <rect x="0" y="0" width="98" height="36" rx="18" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="49" y="23" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E8E4DC">SwiftUI</text>
+
+      <rect x="110" y="0" width="110" height="36" rx="18" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="165" y="23" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E8E4DC">Django 5</text>
+
+      <rect x="232" y="0" width="156" height="36" rx="18" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="310" y="23" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E8E4DC">REST Framework</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: MOBILE INTERFACE + COLLECTIBLE 3D CARD COMPOSITION -->
+
+  <!-- Left Recessed Phone: Club Rosters (pure NavigationStack, NO invented bottom tab bar) -->
+  <g filter="url(#phoneShadow)">
+    <rect x="626" y="138" width="286" height="584" rx="38" fill="url(#phoneShell)" stroke="rgba(255,255,255,0.13)" stroke-width="1.5"/>
+    <rect x="636" y="148" width="266" height="564" rx="30" fill="url(#phoneScreen)"/>
+    <rect x="733" y="160" width="72" height="18" rx="9" fill="#07080B"/>
+    <text x="654" y="173" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C9C5BC">9:41</text>
+
+    <text x="650" y="216" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#758D92">ROSTER DIRECTORY</text>
+    <text x="650" y="242" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F1EDE5">Club Rosters</text>
+    <text x="650" y="264" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C96A3">Top card OVR per club</text>
+    <line x1="650" y1="282" x2="888" y2="282" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+      <rect x="646" y="304" width="246" height="66" rx="13" fill="rgba(255,255,255,0.042)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+      <circle cx="674" cy="337" r="15" fill="#0F766E" stroke="#2DD4BF" stroke-width="1.6"/>
+      <text x="674" y="341" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF">RPL</text>
+      <text x="698" y="332" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="650" fill="#F1EDE5">Ridgeport Lanterns</text>
+      <text x="698" y="350" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" fill="#94A3B8">Ridgeport · 1974</text>
+      <rect x="846" y="323" width="36" height="28" rx="8" fill="rgba(45,212,191,0.20)"/>
+      <text x="864" y="341.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#5EEAD4">96</text>
+      <rect x="646" y="382" width="246" height="66" rx="13" fill="rgba(255,255,255,0.042)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+      <circle cx="674" cy="415" r="15" fill="#1E40AF" stroke="#FB7185" stroke-width="1.6"/>
+      <text x="674" y="419" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF">CBH</text>
+      <text x="698" y="410" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="650" fill="#F1EDE5">Calder Bay Herons</text>
+      <text x="698" y="428" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" fill="#94A3B8">Calder Bay · 1981</text>
+      <rect x="846" y="401" width="36" height="28" rx="8" fill="rgba(251,113,133,0.20)"/>
+      <text x="864" y="419.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#FDA4AF">95</text>
+      <rect x="646" y="460" width="246" height="66" rx="13" fill="rgba(255,255,255,0.042)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+      <circle cx="674" cy="493" r="15" fill="#3F6212" stroke="#A3E635" stroke-width="1.6"/>
+      <text x="674" y="497" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF">ALD</text>
+      <text x="698" y="488" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="650" fill="#F1EDE5">Alderton Ibex</text>
+      <text x="698" y="506" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" fill="#94A3B8">Alderton · 1992</text>
+      <rect x="846" y="479" width="36" height="28" rx="8" fill="rgba(163,230,53,0.18)"/>
+      <text x="864" y="497.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#BEF264">92</text>
+      <rect x="646" y="538" width="246" height="66" rx="13" fill="rgba(255,255,255,0.042)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+      <circle cx="674" cy="571" r="15" fill="#4C0519" stroke="#D1D5DB" stroke-width="1.6"/>
+      <text x="674" y="575" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF">VB</text>
+      <text x="698" y="566" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="650" fill="#F1EDE5">Velmora Basket</text>
+      <text x="698" y="584" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" fill="#94A3B8">Velmora · 1958</text>
+      <rect x="846" y="557" width="36" height="28" rx="8" fill="rgba(209,213,219,0.16)"/>
+      <text x="864" y="575.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#E5E7EB">82</text>
+
+    <rect x="731" y="696" width="76" height="4" rx="2" fill="rgba(255,255,255,0.28)"/>
+  </g>
+
+  <!-- Right Recessed Phone: PackMarket -->
+  <g filter="url(#phoneShadow)">
+    <rect x="1262" y="138" width="256" height="584" rx="38" fill="url(#phoneShell)" stroke="rgba(255,255,255,0.13)" stroke-width="1.5"/>
+    <rect x="1272" y="148" width="236" height="564" rx="30" fill="url(#phoneScreen)"/>
+    <rect x="1354" y="160" width="72" height="18" rx="9" fill="#07080B"/>
+    <text x="1290" y="173" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C9C5BC">9:41</text>
+
+    <text x="1286" y="216" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#758D92">CREDITS · 1,000</text>
+    <text x="1286" y="242" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F1EDE5">PackMarket</text>
+    <text x="1286" y="264" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C96A3">Weighted rarity card packs</text>
+    <line x1="1286" y1="280" x2="1494" y2="280" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+      <rect x="1282" y="294" width="216" height="82" rx="14" fill="url(#pack_gold)" stroke="rgba(234,179,8,0.42)" stroke-width="1.2"/>
+      <polygon points="1310,318 1323,335 1310,352 1297,335" fill="#FACC15" opacity="0.92"/>
+      <text x="1338" y="329" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1EDE5">Gold Pack</text>
+      <rect x="1338" y="339" width="92" height="22" rx="11" fill="rgba(234,179,8,0.18)"/>
+      <text x="1384" y="354" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FACC15">500 Coins</text>
+      <rect x="1282" y="390" width="216" height="82" rx="14" fill="url(#pack_amethyst)" stroke="rgba(168,85,247,0.45)" stroke-width="1.2"/>
+      <polygon points="1310,414 1323,431 1310,448 1297,431" fill="#C084FC" opacity="0.92"/>
+      <text x="1338" y="425" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1EDE5">Amethyst Pack</text>
+      <rect x="1338" y="435" width="92" height="22" rx="11" fill="rgba(168,85,247,0.18)"/>
+      <text x="1384" y="450" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#C084FC">800 Coins</text>
+      <rect x="1282" y="486" width="216" height="82" rx="14" fill="url(#pack_diamond)" stroke="rgba(56,189,248,0.48)" stroke-width="1.2"/>
+      <polygon points="1310,510 1323,527 1310,544 1297,527" fill="#38BDF8" opacity="0.92"/>
+      <text x="1338" y="521" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1EDE5">Diamond Pack</text>
+      <rect x="1338" y="531" width="92" height="22" rx="11" fill="rgba(56,189,248,0.18)"/>
+      <text x="1384" y="546" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">1,000 Coins</text>
+
+    <line x1="1286" y1="590" x2="1494" y2="590" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <text x="1286" y="610" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#B49A78">SIX RARITY TIERS</text>
+    <circle cx="1294" cy="628" r="6" fill="#FACC15" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><circle cx="1316" cy="628" r="6" fill="#EF4444" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><circle cx="1338" cy="628" r="6" fill="#A855F7" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><circle cx="1360" cy="628" r="6" fill="#38BDF8" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><circle cx="1382" cy="628" r="6" fill="#EC4899" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><circle cx="1404" cy="628" r="6" fill="#2563EB" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+    <text x="1494" y="632" text-anchor="end" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">55–95+ OVR</text>
+    <rect x="1352" y="696" width="76" height="4" rx="2" fill="rgba(255,255,255,0.28)"/>
+  </g>
+
+  <!-- Center Hero Collectible 3D Player Card (attributes from PLAYERS[0], original vector crest) -->
+  <g filter="url(#cardShadow)">
+    <rect x="932" y="128" width="310" height="584" rx="30" fill="url(#dbdCard)" stroke="rgba(147,197,253,0.48)" stroke-width="2"/>
+    <rect x="942" y="138" width="290" height="564" rx="24" fill="url(#dbdShine)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+    <!-- Top OVR & Emblem -->
+    <text x="966" y="218" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF">96</text>
+    <text x="968" y="244" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#93C5FD">OVR · GUARD</text>
+
+    <circle cx="1196" cy="194" r="22" fill="url(#ballGrad)" stroke="#1C1917" stroke-width="2"/>
+    <path d="M 1174 194 Q 1196 190.04 1218 194" fill="none" stroke="#1C1917" stroke-width="2.2"/>
+    <path d="M 1196 172 Q 1199.96 194 1196 216" fill="none" stroke="#1C1917" stroke-width="2.2"/>
+    <path d="M 1181.48 178.16 Q 1192.48 194 1181.48 209.84" fill="none" stroke="#1C1917" stroke-width="2"/>
+    <path d="M 1210.52 178.16 Q 1199.52 194 1210.52 209.84" fill="none" stroke="#1C1917" stroke-width="2"/>
+
+    <!-- Shield Crest -->
+    <polygon points="1087,278 1170,326 1152,436 1087,472 1022,436 1004,326" fill="rgba(8,19,41,0.68)" stroke="rgba(180,154,120,0.72)" stroke-width="2"/>
+
+    <circle cx="1087" cy="358" r="44" fill="url(#ballGrad)" stroke="#1C1917" stroke-width="2"/>
+    <path d="M 1043 358 Q 1087 350.08 1131 358" fill="none" stroke="#1C1917" stroke-width="2.2"/>
+    <path d="M 1087 314 Q 1094.92 358 1087 402" fill="none" stroke="#1C1917" stroke-width="2.2"/>
+    <path d="M 1057.96 326.32 Q 1079.96 358 1057.96 389.68" fill="none" stroke="#1C1917" stroke-width="2"/>
+    <path d="M 1116.04 326.32 Q 1094.04 358 1116.04 389.68" fill="none" stroke="#1C1917" stroke-width="2"/>
+    <rect x="1044" y="416" width="86" height="32" rx="8" fill="#0B1936" stroke="rgba(147,197,253,0.55)" stroke-width="1.2"/>
+    <text x="1087" y="438" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">#58</text>
+
+    <!-- Rarity Pill -->
+    <rect x="990" y="500" width="194" height="30" rx="15" fill="rgba(147,197,253,0.16)" stroke="rgba(147,197,253,0.45)" stroke-width="1"/>
+    <text x="1087" y="519.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="#E0F2FE">DARK BLUE DIAMOND</text>
+
+    <!-- Card Title & Subtitle -->
+    <text x="1087" y="566" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Collectible Player Card</text>
+    <text x="1087" y="592" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.2" fill="#93C5FD">3D FLIP · PLAYMAKING</text>
+
+    <!-- Grounded Physical Attributes -->
+    <rect x="966" y="618" width="114" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="1023" y="637" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">194 cm</text>
+    <text x="1023" y="654" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1" fill="#93C5FD">HEIGHT</text>
+
+    <rect x="1094" y="618" width="114" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="1151" y="637" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">6 yrs</text>
+    <text x="1151" y="654" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1" fill="#93C5FD">EXPERIENCE</text>
+  </g>
+
+  <!-- Quiet Editorial Footer -->
+  <text x="76" y="846" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#8C96A3">ERTÜRK ERYAVUZ</text>
+  <text x="1524" y="846" text-anchor="end" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6E7785">Fictional players and clubs · Sample data</text>
+</svg>
