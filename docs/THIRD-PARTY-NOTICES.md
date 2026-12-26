@@ -32,3 +32,6 @@ The group, cart, and person-add glyphs on the Home screen buttons use or adapt p
 
 ## 4. Rights Boundary Notice
 The Creative Commons license above covers **copyright in the photograph** subject to attribution. It does not imply endorsement by its author. The photograph shows no person, club mark, or sponsor.
+
+## 5. Licence Status
+No open-source licence is granted for the original work in this repository; all rights reserved. The third-party photograph and icons listed above keep their own licences.

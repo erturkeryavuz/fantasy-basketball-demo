@@ -132,7 +132,7 @@ function createInitialState() {
   return {
     isLoggedIn: false,
     username: "hoopfan",
-    email: "hoopfan@gmail.com",
+    email: "hoopfan@example.com",
     token: null,
     credits: STARTING_CREDITS,
     myCards: [],
@@ -567,7 +567,7 @@ function renderRegister() {
         </div>
         <div class="sw-field-group">
           <label class="sw-field-label" for="regEmail">Email</label>
-          <input id="regEmail" class="sw-textfield" type="email" value="newcoach@gmail.com" required />
+          <input id="regEmail" class="sw-textfield" type="email" value="newcoach@example.com" required />
         </div>
         <div class="sw-field-group">
           <label class="sw-field-label" for="regPassword">Password</label>
@@ -1143,7 +1143,7 @@ function bindDynamicEvents() {
       djangoView: "LoginView",
       permission: "AllowAny",
       request: { username: u, password: "••••••••" },
-      response: { message: `✅ Welcome, ${u}!`, username: u, email: `${u}@gmail.com`, token: DEMO_TOKEN },
+      response: { message: `✅ Welcome, ${u}!`, username: u, email: `${u}@example.com`, token: DEMO_TOKEN },
       note: "Simulated login succeeded and stored demo token.",
     });
     navigate("home");
